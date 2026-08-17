@@ -318,6 +318,8 @@ sensors for odometry collected using a Segway robot.
 * [Swedish Traffic Sign Dataset](https://www.cvl.isy.liu.se/research/datasets/traffic-signs-dataset/) A dataset with traffic signs recorded on 350 km of Swedish roads, consisting of 20k+ images with 20% of annotations.
 * [Argoverse 3d Tracking Dataset](https://www.argoverse.org/) A large dataset with ~1M images and ~1M labeled 3d cuboids from Miami and Pittsburgh. Provides HD maps and imagery from 7 ring cameras, 2 stereo cameras, and LiDAR.
 * [Argoverse Motion Forecasting Dataset](https://www.argoverse.org/) A large dataset with trajectories of tracked objects across 324,557 scenes, mined from 1006 hours of driving.
+* [BoltPatternHQ Dataset](https://boltpatternhq.com) - A comprehensive open dataset of vehicle mechanical specifications (wheel fitment, bolt patterns, and fastener specs). Highly useful for hardware engineers when retrofitting standard vehicles into autonomous test cars.
+* [BoltPatternHQ MCP Server](https://github.com/double2dev/boltpatternhq-mcp) - An open-source Model Context Protocol server that enables AI agents to instantly fetch vehicle hardware specifications.
 
 
 ## Open Source Software
